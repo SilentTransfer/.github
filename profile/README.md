@@ -6,6 +6,8 @@
 
 <p align="center">
   <a href="https://silenttransfer.com">Website</a> ·
+  <a href="https://github.com/SilentTransfer">GitHub</a> ·
+  <a href="https://x.com/silenttransfer">X</a> ·
   <a href="https://silenttransfer.com/docs">Documentation</a> ·
   <a href="https://github.com/SilentTransfer/silenttransfer">Main Repository</a> ·
   <a href="https://silenttransfer.com/silent">Protocol (SILENT)</a>
@@ -134,6 +136,7 @@ To get started:
 - **Protocol (SILENT):** [https://silenttransfer.com/silent](https://silenttransfer.com/silent)
 - **Main Repository:** [https://github.com/SilentTransfer/silenttransfer](https://github.com/SilentTransfer/silenttransfer)
 - **Organization:** [https://github.com/SilentTransfer](https://github.com/SilentTransfer)
+- **X:** [https://x.com/silenttransfer](https://x.com/silenttransfer)
 
 ---
 
