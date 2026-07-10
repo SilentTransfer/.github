@@ -11,6 +11,13 @@
   <a href="https://silenttransfer.com/silent">Protocol (SILENT)</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/SilentTransfer/silenttransfer"><img src="https://img.shields.io/badge/network-Robinhood%20Chain%20Testnet-0ea5e9?style=flat-square" alt="Network" /></a>
+  <a href="https://silenttransfer.com/silent"><img src="https://img.shields.io/badge/SILENT-1B%20hard%20cap-10b981?style=flat-square" alt="SILENT" /></a>
+  <a href="https://silenttransfer.com"><img src="https://img.shields.io/badge/KYC-not%20in%20product%20path-6366f1?style=flat-square" alt="No KYC" /></a>
+  <a href="https://github.com/SilentTransfer/silenttransfer"><img src="https://img.shields.io/badge/privacy-partial%20%2F%20honest-f59e0b?style=flat-square" alt="Privacy" /></a>
+</p>
+
 ---
 
 ## What is SilentTransfer?
