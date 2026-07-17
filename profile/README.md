@@ -10,14 +10,18 @@
   <a href="https://x.com/silenttransfer">X</a> ·
   <a href="https://silenttransfer.com/docs">Documentation</a> ·
   <a href="https://github.com/SilentTransfer/silenttransfer">Main Repository</a> ·
-  <a href="https://silenttransfer.com/silent">Protocol (SILENT)</a>
+  <a href="https://silenttransfer.com/silent">Protocol (sthood)</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/SilentTransfer/silenttransfer"><img src="https://img.shields.io/badge/network-Robinhood%20Chain%20Testnet-0ea5e9?style=flat-square" alt="Network" /></a>
-  <a href="https://silenttransfer.com/silent"><img src="https://img.shields.io/badge/SILENT-1B%20hard%20cap-10b981?style=flat-square" alt="SILENT" /></a>
+  <a href="https://silenttransfer.com/silent"><img src="https://img.shields.io/badge/sthood-1B%20hard%20cap-10b981?style=flat-square" alt="sthood" /></a>
   <a href="https://silenttransfer.com"><img src="https://img.shields.io/badge/KYC-not%20in%20product%20path-6366f1?style=flat-square" alt="No KYC" /></a>
   <a href="https://github.com/SilentTransfer/silenttransfer"><img src="https://img.shields.io/badge/privacy-partial%20%2F%20honest-f59e0b?style=flat-square" alt="Privacy" /></a>
+</p>
+
+<p align="center">
+  <code>CA: 0x01f44ADdf4af1DB2d9016a4992FFef5163648c0a</code>
 </p>
 
 ---
@@ -28,7 +32,11 @@ SilentTransfer is privacy-oriented private transfer infrastructure for public EV
 
 On a public blockchain, a normal wallet-to-wallet send exposes the recipient’s primary address immediately. SilentTransfer routes value to a **fresh one-time destination**, then lets the intended recipient **claim** into their wallet. The result is stronger recipient privacy than a plain transfer—while remaining honest about limits: chain explorers still show public transactions, and privacy today is **partial**, not full anonymity or mixer-grade unlinkability.
 
-The protocol asset is **SILENT** (hard-capped at 1,000,000,000). Allocation policy targets a Virtual-style fair launch: community-majority supply with a small protocol share for operations—**0% VC**.
+The protocol asset is **sthood** (hard-capped at 1,000,000,000). Official contract address:
+
+`0x01f44ADdf4af1DB2d9016a4992FFef5163648c0a`
+
+Allocation policy targets a Virtual-style fair launch: community-majority supply with a small protocol share for operations—**0% VC**.
 
 ## Why SilentTransfer exists
 
@@ -38,7 +46,7 @@ Public blockchains are transparent by design. That transparency is excellent for
 - **No product-grade private transfer UX** — Privacy research exists (stealth addresses, standards), but operators and users lack a clean console + API to use it day to day.
 - **No KYC-free product rail** — Many “privacy” products force identity gates. SilentTransfer keeps KYC out of the product path.
 - **No honest status** — The market is full of overclaims. We document what is private **now** vs what is still roadmap.
-- **No fair protocol asset model** — Community-first supply with hard-capped SILENT, not VC-dominated tokenomics.
+- **No fair protocol asset model** — Community-first supply with hard-capped **sthood**, not VC-dominated tokenomics.
 
 ## Core capabilities
 
@@ -51,7 +59,7 @@ Public blockchains are transparent by design. That transparency is excellent for
 | Professional console | Next.js app: send, receive, scanner, transactions, analytics, settings |
 | Public API | FastAPI backend for registrations, announcements, stats, and relay paths |
 | Wallet support | Connect via standard EVM wallets (wagmi / WalletConnect-compatible flow) |
-| Protocol asset | **SILENT** — 1B hard cap · community-majority · 0% VC · see `/silent` |
+| Protocol asset | **sthood** — 1B hard cap · community-majority · 0% VC · CA `0x01f44ADdf4af1DB2d9016a4992FFef5163648c0a` |
 
 ## How it works
 
@@ -88,19 +96,21 @@ Private send ──►  one-time address  ◄── scan / discover
 
 SilentTransfer is a full-stack monorepo: web console, API, and Solidity contracts.
 
-**User layer** — Next.js console for private send/receive, scanner, transactions, analytics, docs, and the SILENT protocol page. SIWE-style session auth where enabled.
+**User layer** — Next.js console for private send/receive, scanner, transactions, analytics, docs, and the **sthood** protocol page. SIWE-style session auth where enabled.
 
 **Core layer** — FastAPI services for registrations, announcements, stats, health, and relay/scanner paths. PostgreSQL (or SQLite in light environments) for operational state.
 
-**Infrastructure layer** — EVM smart contracts (Hardhat): registry / messenger-oriented surfaces, SilentToken, paymaster scaffolding. Primary network today: **Robinhood Chain Testnet** (`46630`). Not affiliated with Robinhood Markets, Inc.
+**Infrastructure layer** — EVM smart contracts (Hardhat): registry / messenger-oriented surfaces, sthood token, paymaster scaffolding. Primary network today: **Robinhood Chain Testnet** (`46630`). Not affiliated with Robinhood Markets, Inc.
 
 **Tech stack:** Next.js · TypeScript · Tailwind · wagmi/viem · FastAPI · PostgreSQL · Solidity · Hardhat · ethers.
 
-## Protocol asset — SILENT
+## Protocol asset — sthood
 
 | | |
 |---|---|
-| Hard cap | **1,000,000,000** SILENT (contract-enforced) |
+| Name / ticker | **sthood** |
+| Contract (CA) | `0x01f44ADdf4af1DB2d9016a4992FFef5163648c0a` |
+| Hard cap | **1,000,000,000** sthood (contract-enforced) |
 | Community | **90%** |
 | Protocol (ops) | **10%** |
 | Team pool | **0%** |
@@ -123,7 +133,7 @@ To get started:
 
 ## Project status and roadmap
 
-**Live (testnet console)** — Private send / receive flow with real on-chain funding to one-time addresses · claim path · scanner · transactions · analytics · docs · SILENT tokenomics page · honest partial-privacy labeling.
+**Live (testnet console)** — Private send / receive flow with real on-chain funding to one-time addresses · claim path · scanner · transactions · analytics · docs · **sthood** tokenomics page · honest partial-privacy labeling.
 
 **Building** — Stronger client-held claim keys · deeper ERC-5564 / ERC-6538 alignment · batch 1→many private send · paymaster / gasless claim UX · privacy score backed by real signals · SDK polish.
 
@@ -133,13 +143,13 @@ To get started:
 
 - **Website:** [https://silenttransfer.com](https://silenttransfer.com)
 - **Documentation:** [https://silenttransfer.com/docs](https://silenttransfer.com/docs)
-- **Protocol (SILENT):** [https://silenttransfer.com/silent](https://silenttransfer.com/silent)
+- **Protocol (sthood):** [https://silenttransfer.com/silent](https://silenttransfer.com/silent)
+- **sthood CA:** `0x01f44ADdf4af1DB2d9016a4992FFef5163648c0a`
 - **Main Repository:** [https://github.com/SilentTransfer/silenttransfer](https://github.com/SilentTransfer/silenttransfer)
 - **Organization:** [https://github.com/SilentTransfer](https://github.com/SilentTransfer)
-- **X:** [https://x.com/silenttransfer](https://x.com/silenttransfer)
 
 ---
 
 <p align="center">
-  <small>&copy; 2026 SilentTransfer</small>
+  <small>&copy; 2026 SilentTransfer · Protocol asset sthood</small>
 </p>
